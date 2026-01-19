@@ -6,6 +6,19 @@ A simple yet effective machine learning pipeline for detecting dental caries (ca
 
 This system converts YOLO-format object detection annotations into a binary classification task (caries vs. no caries) and provides a complete training and evaluation pipeline.
 
+
+<img width="1918" height="1027" alt="image" src="https://github.com/user-attachments/assets/d92e4a3a-0f09-4a9b-bcf2-c59c90cf041b" />
+<img width="1918" height="1024" alt="image" src="https://github.com/user-attachments/assets/32664a98-c366-4492-a633-1a312d3d31be" />
+<img width="1919" height="1032" alt="image" src="https://github.com/user-attachments/assets/42b2af54-7c75-44d2-986d-1e43557b26eb" />
+<img width="1918" height="1027" alt="image" src="https://github.com/user-attachments/assets/dd208ded-b160-458b-bfc1-28d30ccae2dd" />
+<img width="1919" height="1026" alt="image" src="https://github.com/user-attachments/assets/7b0f3c70-07e6-4b78-bf31-d9e205e55d33" />
+<img width="1914" height="1025" alt="image" src="https://github.com/user-attachments/assets/0bb2087a-2875-4e97-ace5-7d99e1b1e345" />
+
+
+
+
+
+
 ## Project Structure
 
 ```
