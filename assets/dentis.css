@@ -1,0 +1,89 @@
+/* Dentis - Light, clean, clinic-like UI */
+:root{
+  --bg: #F6F8FC;
+  --card: #FFFFFF;
+  --text: #0B1220;
+  --muted: #5B667A;
+  --primary: #1E88E5;
+  --primary-2: #1565C0;
+  --border: #E6EAF2;
+  --shadow: 0 10px 30px rgba(16,24,40,.08);
+  --radius: 18px;
+}
+
+html, body, [data-testid="stAppViewContainer"]{
+  background: var(--bg) !important;
+}
+
+.block-container{
+  padding-top: 1.3rem !important;
+  padding-bottom: 2.5rem !important;
+}
+
+.dentis-hero{
+  background: linear-gradient(135deg, #FFFFFF 0%, #F2F7FF 55%, #EAF3FF 100%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 26px 26px 22px 26px;
+}
+
+.dentis-title{
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: var(--text);
+  margin: 0;
+}
+
+.dentis-sub{
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.dentis-card{
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 18px;
+}
+
+.dentis-badge{
+  display:inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(30,136,229,.12);
+  border: 1px solid rgba(30,136,229,.25);
+  color: var(--primary-2);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.dentis-kpi{
+  display:flex;
+  gap:12px;
+  align-items:center;
+}
+
+.dentis-kpi strong{
+  font-size: 18px;
+  color: var(--text);
+}
+
+.dentis-muted{ color: var(--muted); }
+
+[data-testid="stFileUploader"]{
+  background: #fff !important;
+  border: 1px dashed #C9D6EE !important;
+  border-radius: var(--radius) !important;
+  padding: 12px !important;
+}
+
+.stButton>button{
+  border-radius: 12px !important;
+  font-weight: 700 !important;
+  padding: 10px 14px !important;
+}

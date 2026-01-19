@@ -1,0 +1,50 @@
+============================================================
+DENTAL CARIES DETECTION - MODEL EVALUATION REPORT
+============================================================
+Generated: 2025-11-25 15:22:41
+
+MODEL CONFIGURATION:
+----------------------------------------
+Model Type: SimpleCNN
+Image Size: 224x224
+Batch Size: 16
+Learning Rate: 0.001
+Confidence Threshold: 0.5
+
+DATASET SUMMARY:
+----------------------------------------
+Total Test Samples: 1380
+Positive Samples (Caries): 311
+Negative Samples (No Caries): 1069
+Class Balance: 22.5% positive
+
+PERFORMANCE METRICS:
+----------------------------------------
+Accuracy: 87.68%
+Precision: 77.22%
+Recall (Sensitivity): 64.31%
+F1-Score: 70.18%
+AUC-ROC: 0.8363
+
+PREDICTIONS SUMMARY:
+----------------------------------------
+Predicted Positive: 259
+Predicted Negative: 1121
+
+CONFUSION MATRIX:
+----------------------------------------
+              Predicted
+              No Caries  Caries
+True No Caries    1010      59
+True Caries        111     200
+
+DETAILED CLASSIFICATION REPORT:
+----------------------------------------
+              precision    recall  f1-score   support
+
+   No Caries       0.90      0.94      0.92      1069
+      Caries       0.77      0.64      0.70       311
+
+    accuracy                           0.88      1380
+   macro avg       0.84      0.79      0.81      1380
+weighted avg       0.87      0.88      0.87      1380

@@ -1,0 +1,15 @@
+path: data/dental_xray_raw
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: caries
+
+
+# train: caries_yolo/train/images
+# val: caries_yolo/valid/images
+# test: caries_yolo/test/images
+
+# names:
+#   0: caries
